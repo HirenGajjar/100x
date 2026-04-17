@@ -4,7 +4,7 @@ Just a single point in a space. Scaler has a magnitude/size but no directions.
 
 ---
 
-Vector is a an ORDERED LIST of numbers. In physics it represents the magnitude and direction.
+Vector is a an ORDERED LIST of numbers. In physics it represents the magnitude and a single direction.
 
 In terms of data it represents the attributes of a single object.
 
@@ -57,3 +57,16 @@ Here the shape of tensors are crusial. It shows how many dimensions we are worki
 With matrixs we can store the data, it is also a TRANSFORMATION (single vector IN - multiple vectors OUT).
 
 Common trasformations are : Scale, Stretch, Rotate, Reflect, Project. etc.
+
+---
+
+Why GPUs ?
+
+CPUs are annoying slow. Rule of thumb is ML is mostly large scaled arithmatic calculations (addition and subtraction or bit manipulation).
+
+
+
+
+---
+
+Week 6
